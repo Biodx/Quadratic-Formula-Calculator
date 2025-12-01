@@ -1,0 +1,7 @@
+The program uses an abstract class to represent the base class in the Similar Method Pattern. It defines the overall steps for calculating the roots of a quadratic equation, including computing and
+printing the discriminant, while leaving the specific root calculations to the subclasses.
+
+The subclasses TwoRealRoots, OneRealRoot, and ComplexRoots each provide their own version of the computeRoots() method, which performs the calculations for that specific kind of root.
+
+The Discriminant class decides which subclass to use based on the value of the discriminant. The Value, Message, and Number classes handle user input and output. They support the main logic but are not
+part of the pattern. The Main class is the program's driver.

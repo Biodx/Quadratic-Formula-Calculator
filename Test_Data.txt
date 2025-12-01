@@ -1,0 +1,14 @@
+One Real Root
+a: 1
+b: 2
+c: 1
+
+Two Real Roots
+a: 1
+b: -8
+c: 5
+
+Complex Roots
+a: 1
+b: 1
+c: 1

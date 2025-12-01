@@ -1,0 +1,1 @@
+The Similar Method Pattern helps reduce repeated code in root calculation logic by combining steps into one base class. It makes it easier to add new types of root calculations in the future without changing the main structure. This also makes the code easier to read and maintain since each calculation is clearly separated into its own class.

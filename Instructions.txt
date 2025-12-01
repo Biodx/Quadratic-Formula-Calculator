@@ -1,0 +1,6 @@
+1. To compile the program enter "javac *.java" into the terminal
+2. To run the program enter "java Main" into the terminal
+3. Enter a number for "a" (not 0)
+4. Enter a number for "b"
+5. Enter a number for "c"
+6. The program will calculate and display the discriminant and the roots of the quadratic formula
